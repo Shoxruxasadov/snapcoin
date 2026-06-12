@@ -1,0 +1,43 @@
+# EAS Build upload rules. When this file exists it REPLACES .gitignore for the
+# EAS project archive — it mirrors .gitignore except that .env is NOT ignored,
+# so EXPO_PUBLIC_* values ship with EAS builds.
+
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# typescript
+*.tsbuildinfo
+
+# generated native folders
+/ios
+/android
+
+# design reference bundle — not needed in builds
+design-handoff/
